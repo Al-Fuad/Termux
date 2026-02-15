@@ -1,0 +1,46 @@
+name: termux
+description: "A powerful and customizable Terminal Emulator for Flutter applications. This plugin allows developers to integrate a fully functional terminal interface into their mobile, desktop, or web apps with ease."
+version: 0.0.1
+homepage: https://github.com/Al-Fuad/Termux
+
+topics:
+  - terminal
+  - termx
+  - termux
+  - flutter-terminal
+  - flutter-termux
+
+environment:
+  sdk: ^3.10.7
+  flutter: '>=3.3.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_web_plugins:
+    sdk: flutter
+  web: ^1.0.0
+  plugin_platform_interface: ^2.0.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  plugin:
+    platforms:
+      android:
+        package: me.alfuad.termux
+        pluginClass: TermuxPlugin
+      ios:
+        pluginClass: TermuxPlugin
+      linux:
+        pluginClass: TermuxPlugin
+      macos:
+        pluginClass: TermuxPlugin
+      windows:
+        pluginClass: TermuxPluginCApi
+      web:
+        pluginClass: TermuxWeb
+        fileName: termux_web.dart
